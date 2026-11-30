@@ -1,4 +1,4 @@
-# Travelto-Nextgen 0.3.15
+# Travelto-Nextgen 0.3.37
 
 Travelto Nextgen is a Minecraft 26.3 Fabric Visual&Assist Mod, which brings many fun and useful features to the game.
 
@@ -20,7 +20,7 @@ Travelto Nextgen is a Minecraft 26.3 Fabric Visual&Assist Mod, which brings many
 - **WaterMark**: Has 2 styles: Logo and Dynamic Island. When switched to Dynamic island Mode, Module's status,Notices, Blocks can be displayed on it. Every features can be highly customized.
 - **TargetHUD**: has 2 styles: Travelto and Skyline. When switched to Travelto, Mob icons are displayed. For mob icons, you can choose what it should display. One is Portrait, the other is SpawnEgg. Additionally, you can choose TargetHUD's styles. For instances, Follow target, Split/Merge and custom aim distance. Will Target at most 4 targets.
 - **ArrayList**: Simply display the modules you are using. The text color can be modified.
-- **Ping**: The default bind is Mouse5. Only can you see your Markers.(*light 'em up!*)
+- **Ping**: The default bind is Mouse5. Client side markers.(*light 'em up!*)
 - **MenuShader**: Can be turned on or off.
 - **HUD Editor**: Scale, color and visibility are variable.
 - **FreeCam**: Support custom fly speed, auto-cancel.
@@ -29,11 +29,19 @@ Travelto Nextgen is a Minecraft 26.3 Fabric Visual&Assist Mod, which brings many
 - **Tracers**: Line up specific entities to your crosshair.
 - **Effects**: Display Effects you current have. (Replaces Vanilla effects display)
 - **X-Ray**: Ore persets mode and custom mode. Seed recovery available on singleplayer.
+- **Fullbright**:☀️☀️☀️☀️☀️☀️
+- **Crosshair**:custom crosshair,like CS2.
+- **HitFX**:Allow you to create more particles and sounds when damage entity or being damaged. Particles and Particle amount can be customized.
 ### Movement
 - **Fly**: May not work properly.
+- **Sprint**:🏃🏃🏃🏃🏃
+- **Speed**: Grim&Vulcan , may not work properly.
 
 ### World
 - **Nuker**: Automatically mining/farming/foraging custom blocks in range. Target mode and turn style are ez to modify. Block groups are supported. 
+
+### Combat
+- **Killaura**(WIP):May not work properly. Rotation System has some problems.
 
 ### Targets
 - Allow you to change what kind of creatures you want to attack or render by ESP.
